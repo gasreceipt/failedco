@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #000000;
+  --primary: #0000ff; /* Web 1.0 Blue */
+  --border: #000000;
+}
+
+body {
+  font-family: "Courier New", Courier, monospace;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.web1-border {
+  border: 2px solid var(--border);
+  box-shadow: 4px 4px 0px var(--border);
+}
+
+.web1-button {
+  @apply bg-white text-black px-4 py-2 font-bold cursor-pointer transition-transform active:translate-x-[2px] active:translate-y-[2px] active:shadow-none;
+  border: 2px solid var(--border);
+  box-shadow: 4px 4px 0px var(--border);
+}
+
+.web1-button:hover {
+  @apply bg-blue-100;
+}
+
+.marquee-container {
+  overflow: hidden;
+  white-space: nowrap;
+  border-bottom: 2px solid var(--border);
+  background: #ffff00; /* Yellow background for attention */
+}
+
+.marquee-content {
+  display: inline-block;
+  animation: marquee 20s linear infinite;
+  padding-left: 100%;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
