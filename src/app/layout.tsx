@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
 import Header from "@/components/Header";
 import Marquee from "@/components/Marquee";
@@ -54,6 +55,7 @@ export default function RootLayout({
                         </p>
                     </footer>
                 </CartProvider>
+                <Analytics />
             </body>
         </html>
     );
