@@ -45,7 +45,7 @@ const Window = ({
             dragMomentum={false}
             initial={initialPos}
             onMouseDown={onFocus}
-            className={`absolute w-80 md:w-96 bg-[#c0c0c0] border-2 border-t-white border-l-white border-b-black border-r-black shadow-xl flex flex-col ${isActive ? 'z-50' : 'z-10'}`}
+            className={`absolute w-[90vw] md:w-96 bg-[#c0c0c0] border-2 border-t-white border-l-white border-b-black border-r-black shadow-xl flex flex-col ${isActive ? 'z-50' : 'z-10'}`}
         >
             {/* Title Bar */}
             <div className={`px-1 py-0.5 flex justify-between items-center ${isActive ? 'bg-gradient-to-r from-blue-900 to-blue-600' : 'bg-gray-400'}`}>
@@ -99,7 +99,7 @@ export default function DesktopHero() {
     const featuredProducts = products.slice(0, 3);
 
     return (
-        <div className="relative h-[calc(100vh-140px)] bg-[#008080] overflow-hidden" ref={constraintsRef}>
+        <div className="relative h-[calc(100dvh-140px)] bg-[#008080] overflow-hidden" ref={constraintsRef}>
 
             {/* Desktop Icons */}
             <div className="absolute top-4 left-4 flex flex-col gap-4 z-0">

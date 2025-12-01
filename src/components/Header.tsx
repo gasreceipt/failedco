@@ -6,7 +6,7 @@ export default function Header() {
   const { count, openCart } = useCart();
 
   return (
-    <header className="border-b-2 border-black p-4 flex justify-between items-center bg-white sticky top-0 z-50">
+    <header className="border-b-2 border-black p-4 flex justify-between items-center bg-white sticky top-0 z-[140]">
       <div className="flex items-center gap-2">
         <div className="w-8 h-8 bg-black rounded-full animate-pulse"></div>
         <Link href="/" className="text-2xl font-bold uppercase tracking-tighter hover:underline decoration-blue-700 decoration-2">
